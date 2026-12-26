@@ -16,6 +16,8 @@
       document.documentElement.setAttribute('lang', l === 'km' ? 'km' : 'en');
     })();
   </script>
+  <script src="site-config.js"></script>
+  <script src="site-gate.js"></script>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="articles.css" />
 </head>
@@ -46,7 +48,9 @@
       <span class="ob-status" id="obStatus"></span>
       <span class="ob-actions">
         <button type="button" class="ob-btn primary" id="obNew"></button>
-        <button type="button" class="ob-btn" id="obExport"></button>
+        <button type="button" class="ob-btn" id="obPublish"></button>
+        <a class="ob-btn" id="obAdmin" href="admin.html"></a>
+        <button type="button" class="ob-btn ghost" id="obExport"></button>
         <button type="button" class="ob-btn" id="obDiscard"></button>
         <button type="button" class="ob-btn ghost" id="obLogout"></button>
       </span>
@@ -63,6 +67,8 @@
 
   <script src="avatars.js"></script>
   <script src="articles-data.js"></script>
+  <script src="owner.js"></script>
+  <script src="github-publish.js"></script>
   <script src="articles.js"></script>
 </body>
 </html>

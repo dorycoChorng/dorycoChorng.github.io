@@ -18,6 +18,8 @@
       if (m) m.setAttribute('content', t === 'dark' ? '#0d1117' : '#f6f8fa');
     })();
   </script>
+  <script src="site-config.js"></script>
+  <script src="site-gate.js"></script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -139,6 +141,10 @@
           <path d="M34.6 22 V19.5 Q36.3 14.5 38 19.5 V22 Z" />
         </g>
       </symbol>
+      <symbol id="i-script" viewBox="0 0 48 48">
+        <rect x="5" y="8" width="38" height="32" rx="7" fill="#4C8BF5" />
+        <path d="M18 17 L11 24 L18 31 M30 17 L37 24 L30 31 M26.5 15 L21.5 33" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
       <symbol id="i-chip" viewBox="0 0 48 48">
         <g stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
           <path d="M17 4 V11 M24 4 V11 M31 4 V11 M17 37 V44 M24 37 V44 M31 37 V44 M4 17 H11 M4 24 H11 M4 31 H11 M37 17 H44 M37 24 H44 M37 31 H44" />
@@ -241,7 +247,7 @@
           <span class="line" style="--i:1"><span data-i18n="nm2">Chorng</span></span>
         </h1>
         <p class="typing fade" style="--i:2"><span id="typed"></span><span class="caret"></span></p>
-        <p class="lead fade" style="--i:3" data-i18n="k7">I'm an Associate of Computer Engineering student at <strong>Tacoma Community College</strong>. I love learning to code and building something new, curiosity is what led me here, and my dream job is to become an <strong>Embedded ML Engineer</strong>.</p>
+        <p class="lead fade" style="--i:3" data-i18n="k7">I'm an Associate of Computer Engineering student at <strong>Tacoma Community College</strong>. I love learning to code and building something new, curiosity is what led me here, and my dream job is in the <strong>semiconductor industry</strong>.</p>
         <div class="cta fade" style="--i:4">
           <a href="#skills" class="btn solid" data-i18n="k8">See my skills</a>
           <a href="#contact" class="btn outline" data-i18n="k9">Contact me</a>
@@ -255,9 +261,9 @@
         </ul>
       </div>
       <figure class="hero-visual fade" style="--i:3">
-        <div class="code-card" id="codeCard" role="img" aria-label="A short summary of Doryco written in Python: a future developer and programmer who knows HTML, CSS, Angular, TypeScript, JavaScript, Java and Python, studying computer engineering, dreaming of being an embedded ML engineer.">
+        <div class="code-card" id="codeCard" role="img" aria-label="A short summary of Doryco written in Python: a future full-stack developer who knows HTML, CSS, Angular, TypeScript, JavaScript, Java, Python and Apps Script, studying computer engineering, dreaming of a job in the semiconductor industry.">
           <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span><div class="lang-tabs" role="tablist" aria-label="Choose a programming language"><button type="button" role="tab" data-lang="javascript" aria-selected="false" tabindex="-1"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-js" /></svg>JS</button><button type="button" role="tab" data-lang="java" aria-selected="false" tabindex="-1"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-java" /></svg>Java</button><button type="button" role="tab" data-lang="python" aria-selected="true" tabindex="0"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-python" /></svg>Python</button><button type="button" role="tab" data-lang="typescript" aria-selected="false" tabindex="-1"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-ts" /></svg>TS</button><button type="button" role="tab" data-lang="json" aria-selected="false" tabindex="-1"><span class="glyph" aria-hidden="true">{ }</span>JSON</button></div><svg class="code-logo" viewBox="0 0 100 100"><use href="#logo" /></svg></div>
-          <pre class="code" aria-hidden="true"><code><span class="cl" style="--i:0"><span class="com"># a quick summary of me</span></span><span class="cl" style="--i:1"><span class="fn">me</span> = {</span><span class="cl" style="--i:2">    <span class="prop">"name"</span>: <span class="str">"Doryco Chorng"</span>,</span><span class="cl" style="--i:3">    <span class="prop">"role"</span>: <span class="str">"Future Developer &amp; Programmer"</span>,</span><span class="cl" style="--i:4">    <span class="prop">"stack"</span>: [</span><span class="cl" style="--i:5">        <span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"Angular"</span>,</span><span class="cl" style="--i:6">        <span class="str">"TypeScript"</span>, <span class="str">"JavaScript"</span>,</span><span class="cl" style="--i:7">        <span class="str">"Java"</span>, <span class="str">"Python"</span>,</span><span class="cl" style="--i:8">    ],</span><span class="cl" style="--i:9">    <span class="prop">"studying"</span>: <span class="str">"Computer Engineering"</span>,</span><span class="cl" style="--i:10">    <span class="prop">"dream"</span>: <span class="str">"Embedded ML Engineer"</span>,</span><span class="cl" style="--i:11">}</span><span class="cl cursor-line" style="--i:12"><span class="kw">print</span>(<span class="fn">me</span>[<span class="str">"role"</span>])</span></code></pre>
+          <pre class="code" aria-hidden="true"><code><span class="cl" style="--i:0"><span class="com"># a quick summary of me</span></span><span class="cl" style="--i:1"><span class="fn">me</span> = {</span><span class="cl" style="--i:2">    <span class="prop">"name"</span>: <span class="str">"Doryco Chorng"</span>,</span><span class="cl" style="--i:3">    <span class="prop">"role"</span>: <span class="str">"Future Full-Stack Developer"</span>,</span><span class="cl" style="--i:4">    <span class="prop">"stack"</span>: [</span><span class="cl" style="--i:5">        <span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"Angular"</span>,</span><span class="cl" style="--i:6">        <span class="str">"TypeScript"</span>, <span class="str">"JavaScript"</span>,</span><span class="cl" style="--i:7">        <span class="str">"Java"</span>, <span class="str">"Python"</span>, <span class="str">"Apps Script"</span>,</span><span class="cl" style="--i:8">    ],</span><span class="cl" style="--i:9">    <span class="prop">"studying"</span>: <span class="str">"Computer Engineering"</span>,</span><span class="cl" style="--i:10">    <span class="prop">"dream"</span>: <span class="str">"Semiconductor Industry"</span>,</span><span class="cl" style="--i:11">}</span><span class="cl cursor-line" style="--i:12"><span class="kw">print</span>(<span class="fn">me</span>[<span class="str">"role"</span>])</span></code></pre>
         </div>
         <figcaption id="codeCaption">A quick summary of me, written in Python.</figcaption>
       </figure>
@@ -296,7 +302,7 @@
           <div class="portrait-frame"><img src="profile.jpg" width="640" height="640" alt="Photo of Doryco Chorng" loading="lazy" decoding="async" /></div>
           <figcaption data-i18n="thatsme">// that's me</figcaption>
         </figure>
-        <p class="statement reveal" data-i18n="k12">I'm <strong>Doryco Chorng</strong>, currently studying for an <strong>Associate degree in Computer Engineering</strong> at Tacoma Community College (TCC). I love learning to code and building something new, and curiosity is what led me here. My dream job is to become an <strong>Embedded ML Engineer</strong>.</p>
+        <p class="statement reveal" data-i18n="k12">I'm <strong>Doryco Chorng</strong>, currently studying for an <strong>Associate degree in Computer Engineering</strong> at Tacoma Community College (TCC). I love learning to code and building something new, and curiosity is what led me here. My dream job is in the <strong>semiconductor industry</strong>.</p>
         <ul class="facts card reveal">
           <li><span data-i18n="k13">Name</span><b data-i18n="nameval">Doryco Chorng</b></li>
           <li><span data-i18n="age">Age</span><b id="ageValue">17 years old</b></li>
@@ -310,8 +316,8 @@
         <svg class="dream-ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-chip" /></svg>
         <div>
           <span class="label" data-i18n="k21">My future dream</span>
-          <h3 data-i18n="k22">Embedded ML Engineer</h3>
-          <p data-i18n="k23">I want to combine computer engineering and machine learning to build smart devices.</p>
+          <h3 data-i18n="k22">Semiconductor Industry</h3>
+          <p data-i18n="k23">I want to build my career in the semiconductor industry, working with the chips that power every device.</p>
         </div>
       </div>
           <div class="story" id="story">
@@ -376,6 +382,7 @@
             <li><svg viewBox="0 0 48 48"><use href="#i-js" /></svg>JavaScript</li>
             <li><svg viewBox="0 0 48 48"><use href="#i-java" /></svg>Java</li>
             <li><svg viewBox="0 0 48 48"><use href="#i-python" /></svg>Python</li>
+            <li><svg viewBox="0 0 48 48"><use href="#i-script" /></svg>Google Apps Script</li>
           </ul>
         </article>
 
@@ -424,10 +431,10 @@
       <div class="title reveal"><span class="num">03 //</span><h2 data-i18n="k2">Professions</h2></div>
       <div class="role-grid">
         <div class="role skill card reveal tint-blue">
-          <div class="skill-head"><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#r-cap" /></svg></span><h3 data-i18n="k24">Computer Engineering Student</h3></div>
+          <div class="skill-head"><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#r-cap" /></svg></span><h3 data-i18n="k24">Electrical Engineering (EE) Student</h3></div>
         </div>
         <div class="role skill card reveal tint-purple">
-          <div class="skill-head"><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#r-layers" /></svg></span><h3 data-i18n="k19">Future Developer &amp; Programmer</h3></div>
+          <div class="skill-head"><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#r-layers" /></svg></span><h3 data-i18n="k19">Future Full-Stack Developer</h3></div>
         </div>
         <div class="role skill card reveal tint-gold">
           <div class="skill-head"><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#r-wrench" /></svg></span><h3 data-i18n="k27">Technical Troubleshooter</h3></div>
@@ -439,7 +446,7 @@
           <div class="skill-head"><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#r-heart" /></svg></span><h3 data-i18n="k31">Community Volunteer</h3></div>
         </div>
         <div class="role skill card reveal tint-orange">
-          <div class="skill-head"><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#r-star" /></svg></span><h3 data-i18n="k33">Student Leader</h3></div>
+          <div class="skill-head"><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#r-star" /></svg></span><h3 data-i18n="k33">Leadership</h3></div>
         </div>
       </div>
     </section>

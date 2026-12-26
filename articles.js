@@ -10,8 +10,6 @@
   const SESSION_KEY = 'doryco_owner_session';
   const PAGE = 12;
 
-  /* The owner check keeps only a salted hash: the password itself is not stored anywhere in this website. */
-  const OWNER = {"salt":"c33fcfb40c40b928cce7bb84d179fd9c","iter":210000,"hash":"8f978bfc5174b500b39602343b055eeb728ee010817d17b10dbc00ee11ff34aa"};
 
   /* ---------- text in both languages (anything missing in Khmer falls back to English) ---------- */
   const T = {
@@ -19,12 +17,13 @@
       home: 'Home', articles: 'Articles', back: 'Back to portfolio',
       title: 'Articles', sub: 'Short articles about coding, learning and building things. Pick one to read.',
       search: 'Search articles...', all: 'All', empty: 'No articles yet', emptyHint: 'Please check back soon.', noMatch: 'No articles match your search.',
+      locked: 'Articles are locked', maint: 'Articles are under maintenance', lockedHint: 'They are not open to visitors right now. Please check back later.',
       min: 'min read', list: 'All articles', share: 'Copy link', copied: 'Link copied!', draft: 'Draft', notFound: 'Article not found', notFoundHint: 'It may have been moved or removed.',
       count: n => n + (n === 1 ? ' article' : ' articles'), owner: 'Owner login', logoutDone: 'Signed out', more: 'Load more', prev: 'Previous', next: 'Next',
       sortNew: 'Newest first', sortOld: 'Oldest first', sortAz: 'A to Z',
       loginTitle: 'Owner login', loginHint: 'Only the website owner can write and edit articles.', user: 'Username', pass: 'Password', signIn: 'Sign in', cancel: 'Cancel',
       loginFail: 'Wrong username or password.', loginLocked: s => 'Too many attempts. Please wait ' + s + ' seconds.', loginNoCrypto: 'This browser cannot verify the login. Please use a modern browser on https or localhost.',
-      ownerMode: 'Owner mode', newArticle: 'Write a story', export: 'Publish (download .zip)', discard: 'Discard local changes', logout: 'Log out',
+      ownerMode: 'Owner mode', newArticle: 'Write a story', publishNow: 'Publish now', admin: 'Admin', publishing: 'Publishing...', publishDone: 'Published! Visitors will see it in a few minutes.', needGh: 'Connect GitHub on the admin page first. Your work is saved here.', export: 'Download .zip', discard: 'Discard local changes', logout: 'Log out',
       unpub: 'You have unpublished changes', synced: 'Everything here is published',
       exportHelp: 'Downloaded "articles-update.zip". Unzip it and copy everything inside (articles-data.js and the pictures) into your website folder, replacing the old articles-data.js. Then upload the folder. Visitors will see your changes after that.',
       edit: 'Edit', del: 'Delete', delConfirm: 'Delete this article? This cannot be undone.', discardConfirm: 'Throw away all local changes (including pictures you added) and go back to the published articles?',
@@ -55,7 +54,7 @@
         [['structure', 'organize', 'organise', 'outline', 'sections'], 'A simple structure works best: introduction, 2 to 4 sections with headings, then a conclusion. Press "Outline for me" and I will add one.'],
         [['picture', 'image', 'photo', 'upload'], 'Drag pictures into the page, paste them, or press + on an empty line. Pictures placed one after another become a neat gallery.'],
         [['title', 'headline'], 'Good titles are short and clear. Press "Suggest title & tags" and I will propose one.'],
-        [['publish', 'export', 'upload site', 'online'], 'Turn on "Ready to publish", then press "Publish (download .zip)" on the owner bar. Unzip it into your website folder and upload.'],
+        [['publish', 'export', 'upload site', 'online'], 'Turn on "Ready to publish", then press "Publish now" on the owner bar.'],
         [['long', 'paragraph', 'read'], 'Keep paragraphs to 3 or 4 sentences. Press "Organize my text" and I will split the long ones.']
       ], byFallback: 'I can help with structure, introductions, conclusions, pictures and publishing. Try one of the buttons above.'
     },
@@ -63,12 +62,13 @@
       home: 'ទំព័រដើម', articles: 'អត្ថបទ', back: 'ត្រឡប់ទៅ portfolio',
       title: 'អត្ថបទ', sub: 'អត្ថបទខ្លីៗអំពីការសរសេរកូដ ការរៀន និងការបង្កើតអ្វីៗ។ ជ្រើសរើសមួយដើម្បីអាន។',
       search: 'ស្វែងរកអត្ថបទ...', all: 'ទាំងអស់', empty: 'មិនទាន់មានអត្ថបទទេ', emptyHint: 'សូមត្រឡប់មកវិញឆាប់ៗ។', noMatch: 'គ្មានអត្ថបទត្រូវនឹងការស្វែងរករបស់អ្នកទេ។',
+      locked: 'អត្ថបទត្រូវបានចាក់សោ', maint: 'អត្ថបទកំពុងថែទាំ', lockedHint: 'អ្នកទស្សនាមិនអាចអានបាននៅពេលនេះទេ។ សូមត្រឡប់មកវិញពេលក្រោយ។',
       min: 'នាទីអាន', list: 'អត្ថបទទាំងអស់', share: 'ចម្លងតំណ', copied: 'បានចម្លងតំណ!', draft: 'សេចក្តីព្រាង', notFound: 'រកមិនឃើញអត្ថបទ', notFoundHint: 'វាប្រហែលជាត្រូវបានផ្លាស់ទី ឬលុបចេញ។',
       count: n => n + ' អត្ថបទ', owner: 'ចូលជាម្ចាស់គេហទំព័រ', logoutDone: 'បានចាកចេញ', more: 'ផ្ទុកបន្ថែម', prev: 'មុន', next: 'បន្ទាប់',
       sortNew: 'ថ្មីបំផុតមុន', sortOld: 'ចាស់បំផុតមុន', sortAz: 'តាមអក្ខរក្រម',
       loginTitle: 'ចូលជាម្ចាស់គេហទំព័រ', loginHint: 'មានតែម្ចាស់គេហទំព័រប៉ុណ្ណោះដែលអាចសរសេរ និងកែអត្ថបទបាន។', user: 'ឈ្មោះអ្នកប្រើ', pass: 'លេខសម្ងាត់', signIn: 'ចូល', cancel: 'បោះបង់',
       loginFail: 'ឈ្មោះអ្នកប្រើ ឬលេខសម្ងាត់មិនត្រឹមត្រូវ។', loginLocked: s => 'ព្យាយាមច្រើនពេក។ សូមរង់ចាំ ' + s + ' វិនាទី។', loginNoCrypto: 'កម្មវិធីរុករកនេះមិនអាចផ្ទៀងផ្ទាត់ការចូលបានទេ។ សូមប្រើកម្មវិធីរុករកទំនើបលើ https ឬ localhost។',
-      ownerMode: 'ម៉ូតម្ចាស់', newArticle: 'សរសេររឿង', export: 'ផ្សព្វផ្សាយ (ទាញយក .zip)', discard: 'បោះបង់ការផ្លាស់ប្តូរក្នុងម៉ាស៊ីន', logout: 'ចាកចេញ',
+      ownerMode: 'ម៉ូតម្ចាស់', newArticle: 'សរសេររឿង', publishNow: 'ផ្សព្វផ្សាយឥឡូវនេះ', admin: 'អ្នកគ្រប់គ្រង', publishing: 'កំពុងផ្សព្វផ្សាយ...', publishDone: 'បានផ្សព្វផ្សាយ! អ្នកទស្សនានឹងឃើញក្នុងប៉ុន្មាននាទីទៀត។', needGh: 'សូមភ្ជាប់ GitHub នៅទំព័រអ្នកគ្រប់គ្រងជាមុនសិន។ ការងាររបស់អ្នកត្រូវបានរក្សាទុកនៅទីនេះ។', export: 'ទាញយក .zip', discard: 'បោះបង់ការផ្លាស់ប្តូរក្នុងម៉ាស៊ីន', logout: 'ចាកចេញ',
       unpub: 'អ្នកមានការផ្លាស់ប្តូរដែលមិនទាន់ផ្សព្វផ្សាយ', synced: 'អ្វីៗទាំងអស់នៅទីនេះបានផ្សព្វផ្សាយហើយ',
       exportHelp: 'បានទាញយក "articles-update.zip"។ ពន្លាវា រួចចម្លងអ្វីៗនៅខាងក្នុង (articles-data.js និងរូបភាព) ទៅក្នុងថតគេហទំព័រ ដោយជំនួស articles-data.js ចាស់។ បន្ទាប់មកផ្ទុកឡើង។ អ្នកទស្សនានឹងឃើញការផ្លាស់ប្តូរបន្ទាប់ពីនោះ។',
       edit: 'កែ', del: 'លុប', delConfirm: 'លុបអត្ថបទនេះ? មិនអាចត្រឡប់វិញបានទេ។', deleted: 'បានលុប', discarded: 'បានបោះបង់ការផ្លាស់ប្តូរ', by: 'ដោយ ជង់ ឌូរីកូ',
@@ -99,7 +99,7 @@
         [['structure', 'organize', 'organise', 'outline', 'sections', 'រចនាសម្ព័ន្ធ', 'គ្រោង'], 'រចនាសម្ព័ន្ធសាមញ្ញល្អបំផុត៖ សេចក្តីផ្តើម ២ ដល់ ៤ ផ្នែកមានចំណងជើង រួចសេចក្តីសន្និដ្ឋាន។ ចុច "ធ្វើគ្រោងឱ្យខ្ញុំ" ខ្ញុំនឹងបន្ថែមឱ្យ។'],
         [['picture', 'image', 'photo', 'upload', 'រូប'], 'អូសរូបភាពចូលទំព័រ បិទភ្ជាប់ ឬចុច + លើបន្ទាត់ទទេ។ រូបភាពដែលដាក់បន្តបន្ទាប់គ្នានឹងក្លាយជាវិចិត្រសាលស្អាត។'],
         [['title', 'headline', 'ចំណងជើង'], 'ចំណងជើងល្អគឺខ្លី និងច្បាស់។ ចុច "ណែនាំចំណងជើង និងស្លាក" ខ្ញុំនឹងស្នើមួយ។'],
-        [['publish', 'export', 'online', 'ផ្សព្វផ្សាយ'], 'ប្តូរទៅ "ត្រៀមផ្សព្វផ្សាយ" រួចចុច "ផ្សព្វផ្សាយ (ទាញយក .zip)" នៅរបារម្ចាស់។ ពន្លាចូលថតគេហទំព័រ រួចផ្ទុកឡើង។'],
+        [['publish', 'export', 'online', 'ផ្សព្វផ្សាយ'], 'ប្តូរទៅ "ត្រៀមផ្សព្វផ្សាយ" រួចចុច "ផ្សព្វផ្សាយឥឡូវនេះ" នៅរបារម្ចាស់។'],
         [['long', 'paragraph', 'read', 'វែង'], 'រក្សាកថាខណ្ឌឱ្យមាន ៣ ឬ ៤ ប្រយោគ។ ចុច "រៀបចំអត្ថបទរបស់ខ្ញុំ" ខ្ញុំនឹងបំបែកកថាខណ្ឌវែងៗ។']
       ], byFallback: 'ខ្ញុំអាចជួយអំពីរចនាសម្ព័ន្ធ សេចក្តីផ្តើម សេចក្តីសន្និដ្ឋាន រូបភាព និងការផ្សព្វផ្សាយ។ សាកល្បងប៊ូតុងមួយខាងលើ។'
     }
@@ -522,24 +522,22 @@
     working = working.filter(x => x.id !== id); await persist(); toast(t().deleted); refreshOwnerBar();
     if (location.hash === '#/') route(); else location.hash = '#/';
   }
+  /* visitors see this while the articles are paused or in maintenance; the owner can still sign in */
+  function showLocked() {
+    const title = window.SITE.mode('articles') === 'paused' ? t().locked : t().maint;
+    setTitle(title);
+    app.innerHTML = '<div class="a-empty"><span class="art-av big" style="--bc:' + COLORS[0] + '">' + BA.art('robot') + '</span><h3>' + esc(title) + '</h3><p>' + esc(t().lockedHint) + '</p><a class="btn solid" href="index.html">' + esc(t().back) + '</a></div>';
+  }
   async function route() {
     const m = location.hash.match(/^#\/a\/(.+)$/);
-    if (m) await showArticle(decodeURIComponent(m[1])); else await showList();
+    if (window.SITE.mode('articles') !== 'open' && !isOwner()) showLocked();
+    else if (m) await showArticle(decodeURIComponent(m[1])); else await showList();
     window.scrollTo({ top: 0, behavior: 'instant' });
+    if (location.hash === '#/new') { history.replaceState(null, '', '#/'); if (isOwner()) openEditor(null); else openLogin(); }
   }
   window.addEventListener('hashchange', route);
 
   /* ---------- owner: login ---------- */
-  const hexToBytes = h => new Uint8Array(h.match(/../g).map(x => parseInt(x, 16)));
-  const bytesToHex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
-  async function derive(user, pass) {
-    const enc = new TextEncoder();
-    const key = await crypto.subtle.importKey('raw', enc.encode(user.trim().toLowerCase() + '\n' + pass), 'PBKDF2', false, ['deriveBits']);
-    const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: hexToBytes(OWNER.salt), iterations: OWNER.iter, hash: 'SHA-256' }, key, 256);
-    return bytesToHex(bits);
-  }
-  const sameHex = (a, b) => { if (a.length !== b.length) return false; let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i); return d === 0; };
-  let fails = 0, lockedUntil = 0;
   function modal(html, cls) {
     const host = $('#modalRoot');
     host.innerHTML = '<div class="a-modal' + (cls ? ' ' + cls : '') + '" role="dialog" aria-modal="true"><div class="a-modal-box">' + html + '</div></div>';
@@ -558,14 +556,11 @@
     $('#lgUser').focus();
     $('#loginForm').addEventListener('submit', async e => {
       e.preventDefault();
-      const now = Date.now();
-      if (now < lockedUntil) { show(t().loginLocked(Math.ceil((lockedUntil - now) / 1000))); return; }
-      if (!(window.crypto && crypto.subtle)) { show(t().loginNoCrypto); return; }
       const go = $('#lgGo'); go.disabled = true;
       try {
-        const h = await derive($('#lgUser').value, $('#lgPass').value);
-        if (sameHex(h, OWNER.hash)) { store.set(SESSION_KEY, '1', true); fails = 0; closeModal(); await loadWorking(); applyOwner(); await route(); toast(t().ownerMode); }
-        else { fails++; $('#lgPass').value = ''; if (fails >= 5) { lockedUntil = Date.now() + 60000; fails = 0; show(t().loginLocked(60)); } else show(t().loginFail); }
+        const r = await window.Owner.login($('#lgUser').value, $('#lgPass').value);
+        if (r.ok) { closeModal(); await loadWorking(); applyOwner(); await route(); toast(t().ownerMode); }
+        else { $('#lgPass').value = ''; show(r.wait ? t().loginLocked(r.wait) : t().loginFail); }
       } catch (er) { show(t().loginNoCrypto); }
       go.disabled = false;
     });
@@ -581,11 +576,11 @@
   }
   function refreshOwnerBar() {
     if (!isOwner()) return;
-    $('#obTitle').textContent = t().ownerMode; $('#obNew').textContent = '+ ' + t().newArticle; $('#obExport').textContent = t().export;
+    $('#obTitle').textContent = t().ownerMode; $('#obNew').textContent = '+ ' + t().newArticle; $('#obExport').textContent = t().export; $('#obPublish').textContent = t().publishNow; $('#obAdmin').textContent = t().admin;
     $('#obDiscard').textContent = t().discard; $('#obLogout').textContent = t().logout;
     const dirty = hasUnpublished(), st = $('#obStatus');
     st.textContent = dirty ? t().unpub : t().synced; st.className = 'ob-status ' + (dirty ? 'warn' : 'ok');
-    $('#obExport').classList.toggle('pulse', dirty);
+    $('#obPublish').classList.toggle('pulse', dirty); $('#obPublish').disabled = !dirty;
     DB.get('kv', 'working').then(w => { $('#obDiscard').hidden = !Array.isArray(w); });
   }
   $('#ownerBtn').addEventListener('click', () => { if (isOwner()) $('#ownerBar').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); else openLogin(); });
@@ -596,9 +591,9 @@
     await DB.del('kv', 'working'); await DB.clear('img'); urls.forEach(u => { try { URL.revokeObjectURL(u); } catch (e) { /* ignore */ } }); urls.clear();
     working = clone(published); refreshOwnerBar(); await route(); toast(t().discarded);
   });
-  $('#obExport').addEventListener('click', async () => {
-    const list = exportable(), files = [];
-    const text = '/* Published articles. This file is what every visitor sees.\n   To publish changes: log in on the articles page and press "Publish (download .zip)".\n   Unzip the download into your website folder (replace this file) and upload it. */\nwindow.ARTICLES_DATA = ' + JSON.stringify(list, null, 2) + ';\n';
+  async function publishFiles(list) {
+    const files = [];
+    const text = '/* Published articles. This file is what every visitor sees.\n   To change it: log in on the articles page, edit, and press "Publish now". */\nwindow.ARTICLES_DATA = ' + JSON.stringify(list, null, 2) + ';\n';
     files.push({ name: 'articles-data.js', data: new TextEncoder().encode(text) });
     const seen = new Set();
     for (const a of list) for (const im of a.images) {
@@ -606,6 +601,20 @@
       const rec = await DB.get('img', im.id);
       if (rec && rec.blob) files.push({ name: im.file, data: new Uint8Array(await rec.blob.arrayBuffer()) });
     }
+    return files;
+  }
+  $('#obPublish').addEventListener('click', async () => {
+    const GH = window.GitHubPublish, b = $('#obPublish'), st = $('#obStatus');
+    if (!GH.connected()) { const help = $('#obHelp'); help.textContent = t().needGh; help.hidden = false; return; }
+    b.disabled = true; st.className = 'ob-status'; st.textContent = t().publishing;
+    try {
+      const list = clone(exportable());
+      await GH.commit(await publishFiles(list), 'Publish articles');
+      published.splice(0, published.length, ...list); refreshOwnerBar(); st.textContent = t().publishDone;
+    } catch (e) { b.disabled = false; st.className = 'ob-status warn'; st.textContent = e.message; }
+  });
+  $('#obExport').addEventListener('click', async () => {
+    const files = await publishFiles(exportable());
     const url = URL.createObjectURL(makeZip(files));
     const a = document.createElement('a'); a.href = url; a.download = 'articles-update.zip'; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1500);

@@ -15,7 +15,7 @@
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
   /* ---------- Language: English / Khmer ---------- */
-  const KM = {"k0":"អំពី","k1":"ជំនាញ","k2":"វិជ្ជាជីវៈ","k3":"ការអប់រំ","k4":"បទពិសោធន៍","k5":"ទំនាក់ទំនង","k6":"<span class=\"ps\">$</span> សួស្តី! ខ្ញុំគឺ","k7":"ខ្ញុំជានិស្សិតថ្នាក់បរិញ្ញាបត្ររង ផ្នែកវិស្វកម្មកុំព្យូទ័រ នៅ <strong>Tacoma Community College</strong>។ ខ្ញុំចូលចិត្តរៀនសរសេរកូដ និងបង្កើតអ្វីដែលថ្មីៗ ភាពចង់ដឹងចង់ឃើញបាននាំខ្ញុំមកទីនេះ ហើយការងារក្តីសុបិនរបស់ខ្ញុំគឺក្លាយជា <strong>វិស្វករ Embedded ML</strong>។","k8":"មើលជំនាញរបស់ខ្ញុំ","k9":"ទាក់ទងខ្ញុំ","k10":"រំកិលចុះក្រោម","k11":"អំពីខ្ញុំ","k12":"ខ្ញុំគឺ <strong>ជង់ ឌូរីកូ</strong> បច្ចុប្បន្នកំពុងសិក្សាថ្នាក់ <strong>បរិញ្ញាបត្ររងផ្នែកវិស្វកម្មកុំព្យូទ័រ</strong> នៅ Tacoma Community College (TCC)។ ខ្ញុំចូលចិត្តរៀនសរសេរកូដ និងបង្កើតអ្វីដែលថ្មីៗ ហើយភាពចង់ដឹងចង់ឃើញបាននាំខ្ញុំមកទីនេះ។ ការងារក្តីសុបិនរបស់ខ្ញុំគឺក្លាយជា <strong>វិស្វករ Embedded ML</strong>។","k13":"ឈ្មោះ","k14":"កំពុងសិក្សា","k15":"សាលា","k16":"ផ្នែកផ្តោត","k17":"សញ្ជាតិ","k18":"បរិញ្ញាបត្ររង វិស្វកម្មកុំព្យូទ័រ","k19":"អ្នកអភិវឌ្ឍ និងអ្នកសរសេរកម្មវិធីនាពេលអនាគត","k20":"ខ្មែរ","k21":"ក្តីសុបិនអនាគតរបស់ខ្ញុំ","k22":"វិស្វករ Embedded ML","k23":"ខ្ញុំចង់ផ្សំវិស្វកម្មកុំព្យូទ័រ និង machine learning ដើម្បីបង្កើតឧបករណ៍ឆ្លាតវៃ។","k24":"និស្សិតវិស្វកម្មកុំព្យូទ័រ","k25":"កម្មវិធីបរិញ្ញាបត្ររងនៅ TCC។","k26":"បង្កើតគេហទំព័រ ចាប់ពីអេក្រង់ដែលមនុស្សមើលឃើញ រហូតដល់ឡូជិកនៅពីក្រោយ។","k27":"អ្នកដោះស្រាយបញ្ហាបច្ចេកទេស","k28":"ដោះស្រាយបញ្ហាបច្ចេកទេស។","k29":"ប្រធានថ្នាក់","k30":"ជួយលោកគ្រូអ្នកគ្រូក្នុងកិច្ចការប្រចាំថ្ងៃ។","k31":"អ្នកស្ម័គ្រចិត្តសហគមន៍","k32":"ស្ម័គ្រចិត្ត និងជួយក្នុងសេវាកម្មសហគមន៍។","k33":"អ្នកដឹកនាំនិស្សិត","k34":"ទទួលខុសត្រូវក្នុងតួនាទីដឹកនាំ។","k35":"២០២៦ &ndash; បច្ចុប្បន្ន","k36":"២០២៥ &ndash; ២០២៦","k37":"២០២៤ &ndash; ២០២៥","k38":"២០១៩ &ndash; ២០២៤","k39":"WA សហរដ្ឋអាមេរិក","k40":"កម្ពុជា","k41":"ជំនាញបរិញ្ញាបត្ររង ផ្នែកវិស្វកម្មកុំព្យូទ័រ។","k42":"សិក្សានៅថ្នាក់ទី១១។","k43":"វិទ្យាល័យនៅកម្ពុជា ថ្នាក់ទី១០។","k44":"សាលាឯកជននៅកម្ពុជា ពីថ្នាក់ទី៥ ដល់ថ្នាក់ទី៩។","k45":"មិថុនា ២០២៥ &ndash; សីហា ២០២៥","k46":"ការដោះស្រាយបញ្ហាបច្ចេកទេស","k47":"ជួសជុលបញ្ហាកុំព្យូទ័រទូទៅ និងដោះស្រាយបញ្ហាបច្ចេកទេសរបស់ម៉ាស៊ីនបោះពុម្ព។","k48":"កញ្ញា ២០២៤ &ndash; កក្កដា ២០២៥","k49":"ប្រធានថ្នាក់ និងអ្នកស្ម័គ្រចិត្តសហគមន៍","k50":"ជួយលោកគ្រូអ្នកគ្រូក្នុងកិច្ចការប្រចាំថ្ងៃនៅក្នុងថ្នាក់ ចូលរួមការងារស្ម័គ្រចិត្តសហគមន៍ និងទទួលខុសត្រូវក្នុងតួនាទីដឹកនាំ។","k51":"ជជែកគ្នា","k52":"ចាប់អារម្មណ៍ធ្វើការជាមួយគ្នា ឬគ្រាន់តែចង់ជម្រាបសួរ? សូមផ្ញើសារតាមទម្រង់ ឬស្វែងរកខ្ញុំតាមគណនីទាំងនេះ។","k53":"ស្វែងរកខ្ញុំតាមអនឡាញ","k54":"ទាក់ទងខ្ញុំ","k55":"សូមបំពេញទម្រង់ ហើយសាររបស់អ្នកនឹងត្រូវបានផ្ញើត្រង់ទៅប្រអប់សំបុត្ររបស់ខ្ញុំ។","k56":"ឈ្មោះពេញ","k57":"អ៊ីមែលរបស់អ្នក","k58":"គោលបំណង","k59":"សារ","k60":"ហេតុអ្វីអ្នកទាក់ទងខ្ញុំ?","k61":"ឱកាសការងារ ឬហ្វឹកហាត់ការ","k62":"សហការលើគម្រោង","k63":"សួរសំណួរ","k64":"មតិកែលម្អអំពី portfolio របស់ខ្ញុំ","k65":"គ្រាន់តែជម្រាបសួរ","k66":"ផ្សេងៗ","k67":"ផ្ញើសារ","k68":"បានផ្ញើសារហើយ!","k69":"ផ្ញើសារមួយទៀត"};
+  const KM = {"k0":"អំពី","k1":"ជំនាញ","k2":"វិជ្ជាជីវៈ","k3":"ការអប់រំ","k4":"បទពិសោធន៍","k5":"ទំនាក់ទំនង","k6":"<span class=\"ps\">$</span> សួស្តី! ខ្ញុំគឺ","k7":"ខ្ញុំជានិស្សិតថ្នាក់បរិញ្ញាបត្ររង ផ្នែកវិស្វកម្មកុំព្យូទ័រ នៅ <strong>Tacoma Community College</strong>។ ខ្ញុំចូលចិត្តរៀនសរសេរកូដ និងបង្កើតអ្វីដែលថ្មីៗ ភាពចង់ដឹងចង់ឃើញបាននាំខ្ញុំមកទីនេះ ហើយការងារក្តីសុបិនរបស់ខ្ញុំគឺធ្វើការក្នុង <strong>ឧស្សាហកម្ម Semiconductor</strong>។","k8":"មើលជំនាញរបស់ខ្ញុំ","k9":"ទាក់ទងខ្ញុំ","k10":"រំកិលចុះក្រោម","k11":"អំពីខ្ញុំ","k12":"ខ្ញុំគឺ <strong>ជង់ ឌូរីកូ</strong> បច្ចុប្បន្នកំពុងសិក្សាថ្នាក់ <strong>បរិញ្ញាបត្ររងផ្នែកវិស្វកម្មកុំព្យូទ័រ</strong> នៅ Tacoma Community College (TCC)។ ខ្ញុំចូលចិត្តរៀនសរសេរកូដ និងបង្កើតអ្វីដែលថ្មីៗ ហើយភាពចង់ដឹងចង់ឃើញបាននាំខ្ញុំមកទីនេះ។ ការងារក្តីសុបិនរបស់ខ្ញុំគឺធ្វើការក្នុង <strong>ឧស្សាហកម្ម Semiconductor</strong>។","k13":"ឈ្មោះ","k14":"កំពុងសិក្សា","k15":"សាលា","k16":"ផ្នែកផ្តោត","k17":"សញ្ជាតិ","k18":"បរិញ្ញាបត្ររង វិស្វកម្មកុំព្យូទ័រ","k19":"អ្នកអភិវឌ្ឍ Full-Stack នាពេលអនាគត","k20":"ខ្មែរ","k21":"ក្តីសុបិនអនាគតរបស់ខ្ញុំ","k22":"ឧស្សាហកម្ម Semiconductor","k23":"ខ្ញុំចង់កសាងអាជីពក្នុងឧស្សាហកម្ម semiconductor ដោយធ្វើការជាមួយបន្ទះឈីបដែលដំណើរការឧបករណ៍ទាំងអស់។","k24":"និស្សិតវិស្វកម្មអគ្គិសនី (EE)","k25":"កម្មវិធីបរិញ្ញាបត្ររងនៅ TCC។","k26":"បង្កើតគេហទំព័រ ចាប់ពីអេក្រង់ដែលមនុស្សមើលឃើញ រហូតដល់ឡូជិកនៅពីក្រោយ។","k27":"អ្នកដោះស្រាយបញ្ហាបច្ចេកទេស","k28":"ដោះស្រាយបញ្ហាបច្ចេកទេស។","k29":"ប្រធានថ្នាក់","k30":"ជួយលោកគ្រូអ្នកគ្រូក្នុងកិច្ចការប្រចាំថ្ងៃ។","k31":"អ្នកស្ម័គ្រចិត្តសហគមន៍","k32":"ស្ម័គ្រចិត្ត និងជួយក្នុងសេវាកម្មសហគមន៍។","k33":"ភាពជាអ្នកដឹកនាំ","k34":"ទទួលខុសត្រូវក្នុងតួនាទីដឹកនាំ។","k35":"២០២៦ &ndash; បច្ចុប្បន្ន","k36":"២០២៥ &ndash; ២០២៦","k37":"២០២៤ &ndash; ២០២៥","k38":"២០១៩ &ndash; ២០២៤","k39":"WA សហរដ្ឋអាមេរិក","k40":"កម្ពុជា","k41":"ជំនាញបរិញ្ញាបត្ររង ផ្នែកវិស្វកម្មកុំព្យូទ័រ។","k42":"សិក្សានៅថ្នាក់ទី១១។","k43":"វិទ្យាល័យនៅកម្ពុជា ថ្នាក់ទី១០។","k44":"សាលាឯកជននៅកម្ពុជា ពីថ្នាក់ទី៥ ដល់ថ្នាក់ទី៩។","k45":"មិថុនា ២០២៥ &ndash; សីហា ២០២៥","k46":"ការដោះស្រាយបញ្ហាបច្ចេកទេស","k47":"ជួសជុលបញ្ហាកុំព្យូទ័រទូទៅ និងដោះស្រាយបញ្ហាបច្ចេកទេសរបស់ម៉ាស៊ីនបោះពុម្ព។","k48":"កញ្ញា ២០២៤ &ndash; កក្កដា ២០២៥","k49":"ប្រធានថ្នាក់ និងអ្នកស្ម័គ្រចិត្តសហគមន៍","k50":"ជួយលោកគ្រូអ្នកគ្រូក្នុងកិច្ចការប្រចាំថ្ងៃនៅក្នុងថ្នាក់ ចូលរួមការងារស្ម័គ្រចិត្តសហគមន៍ និងទទួលខុសត្រូវក្នុងតួនាទីដឹកនាំ។","k51":"ជជែកគ្នា","k52":"ចាប់អារម្មណ៍ធ្វើការជាមួយគ្នា ឬគ្រាន់តែចង់ជម្រាបសួរ? សូមផ្ញើសារតាមទម្រង់ ឬស្វែងរកខ្ញុំតាមគណនីទាំងនេះ។","k53":"ស្វែងរកខ្ញុំតាមអនឡាញ","k54":"ទាក់ទងខ្ញុំ","k55":"សូមបំពេញទម្រង់ ហើយសាររបស់អ្នកនឹងត្រូវបានផ្ញើត្រង់ទៅប្រអប់សំបុត្ររបស់ខ្ញុំ។","k56":"ឈ្មោះពេញ","k57":"អ៊ីមែលរបស់អ្នក","k58":"គោលបំណង","k59":"សារ","k60":"ហេតុអ្វីអ្នកទាក់ទងខ្ញុំ?","k61":"ឱកាសការងារ ឬហ្វឹកហាត់ការ","k62":"សហការលើគម្រោង","k63":"សួរសំណួរ","k64":"មតិកែលម្អអំពី portfolio របស់ខ្ញុំ","k65":"គ្រាន់តែជម្រាបសួរ","k66":"ផ្សេងៗ","k67":"ផ្ញើសារ","k68":"បានផ្ញើសារហើយ!","k69":"ផ្ញើសារមួយទៀត"};
   const KMPH = {"p0":"ឈ្មោះពេញរបស់អ្នក","p1":"ដើម្បីឱ្យខ្ញុំអាចឆ្លើយតបទៅអ្នក","p2":"សរសេរសាររបស់អ្នកនៅទីនេះ..."};
   Object.assign(KM, { sch1: 'សាលារៀនជំនាន់ថ្មីវិទ្យាល័យព្រះយុគន្ធរ', sch2: 'សាលារៀនអន្តរជាតិបញ្ញាសាស្ត្រ សាខាសែនសុខ', sch2p: 'ភ្នំពេញ កម្ពុជា' });
   Object.assign(KM, { ach: 'សមិទ្ធផល', silver: 'មេដាយប្រាក់', bronze: 'មេដាយសំរិទ្ធ', honor: 'វិញ្ញាបនបត្រកិត្តិយស', runner: 'ជ័យលាភីលេខ ៣ (3rd Runner-up)', intl: 'ការប្រកួតអន្តរជាតិ', y2025: '២០២៥', y2019: '២០១៩' });
@@ -24,6 +24,13 @@
   Object.assign(KM, { thatsme: '// នេះជាខ្ញុំ' });
   Object.assign(KM, {"st_label":"រឿងផ្ទាល់ខ្លួន","st_title":"ដំណើររបស់ខ្ញុំ","st_intro":"ខ្ញុំឈ្មោះ ជង់ ឌូរីកូ ហើយបច្ចុប្បន្នខ្ញុំជានិស្សិតអន្តរជាតិ កំពុងសិក្សាថ្នាក់បរិញ្ញាបត្ររងផ្នែកវិស្វកម្មកុំព្យូទ័រ នៅ TCC។ វាជាដំណើរដ៏លំបាក និងត្រូវការការតស៊ូខ្លាំង។","st1_when":"កុមារភាព","st1_g":"ពិន្ទុ E","st1_t":"ចំណុចចាប់ផ្តើម","st1_p":"ខ្ញុំចាប់ផ្តើមដំណើរនេះតាំងពីកុមារភាព ដោយមានលទ្ធផលមិនល្អ ភាគច្រើនទទួលបានពិន្ទុ E។ វាបន្តតាំងពីមត្តេយ្យ រហូតដល់បឋមសិក្សា។","st2_when":"វិទ្យាល័យ","st2_g":"ពិន្ទុ B","st2_t":"កាន់តែរឹងមាំ","st2_p":"ពេលខ្ញុំចាប់ផ្តើមរៀនវិទ្យាល័យ ពិន្ទុរបស់ខ្ញុំចាប់ផ្តើមឡើងដល់ B ហើយនៅរក្សាបានស្ថិរភាព។","st3_when":"សហរដ្ឋអាមេរិក","st3_g":"សិក្សានៅសហរដ្ឋអាមេរិក","st3_t":"ឱកាសដ៏ធំ","st3_p":"បន្ទាប់មក ខ្ញុំទទួលបានឱកាសទៅសិក្សានៅសហរដ្ឋអាមេរិក ដែលជាសមិទ្ធផលដ៏ល្អបំផុតក្នុងជីវិតរបស់ខ្ញុំ។","st4_when":"TCC","st4_g":"GPA 4.0","st4_t":"រំលងឆ្នាំចុងក្រោយ","st4_p":"ខ្ញុំក៏មានឱកាសរំលងឆ្នាំចុងក្រោយនៃវិទ្យាល័យ ហើយចាប់ផ្តើមនៅ TCC ដោយទទួលបានទាំងសញ្ញាបត្រវិទ្យាល័យ និងបរិញ្ញាបត្ររងផ្នែកវិស្វកម្មកុំព្យូទ័រ ជាមួយ GPA 4.0 ដែលរក្សាបានស្ថិរភាព។","nm1":"ជង់","nm2":"ឌូរីកូ","nameval":"ជង់ ឌូរីកូ"});
   Object.assign(KM, { art_h: 'អត្ថបទ', art_nav: 'អត្ថបទ', art_lead: 'ខ្ញុំសរសេរអត្ថបទខ្លីៗអំពីការសរសេរកូដ ការរៀន និងការបង្កើតអ្វីៗ។ វានៅលើទំព័រផ្ទាល់ខ្លួន ដែលអ្នកអាចអានបានគ្រប់ពេល។', art_latest: 'ថ្មីៗ', art_btn: 'អានអត្ថបទរបស់ខ្ញុំ' });
+  /* site-config.js decides if visitors can read the articles */
+  const ART_MODE = window.SITE.mode('articles'), ART_LOCKED = ART_MODE !== 'open';
+  if (ART_LOCKED) {
+    $('[data-i18n="art_lead"]').textContent = ART_MODE === 'paused' ? 'My articles are locked for now. Please check back later.' : 'My articles are under maintenance. Please check back soon.';
+    $('[data-i18n="art_btn"]').textContent = ART_MODE === 'paused' ? 'Articles locked' : 'Under maintenance';
+    Object.assign(KM, { art_lead: ART_MODE === 'paused' ? 'អត្ថបទរបស់ខ្ញុំត្រូវបានចាក់សោជាបណ្តោះអាសន្ន។ សូមត្រឡប់មកវិញពេលក្រោយ។' : 'អត្ថបទរបស់ខ្ញុំកំពុងថែទាំ។ សូមត្រឡប់មកវិញឆាប់ៗ។', art_btn: ART_MODE === 'paused' ? 'អត្ថបទបានចាក់សោ' : 'កំពុងថែទាំ' });
+  }
   Object.assign(KM, { hack: 'អាល់ប៊ុមហាកាតុន', hack_nav: 'ហាកាតុន', hk_intro: 'រូបថតពី Kidkathon និង Tech Kid កម្ពុជា ជាព្រឹត្តិការណ៍ហាកាតុនដែលខ្ញុំបានចូលរួម ដើម្បីទទួលបទពិសោធន៍។', hk_tk: 'Tech Kid កម្ពុជា', hk_t3: 'ការសាងសង់ដោយផ្ទាល់', hk1_c: 'កសាងផ្ទះឆ្លាតវៃពីក្រដាសកាតុងជាមួយបន្ទះ micro:bit', hk2_c: 'សរសេរកូដក្នុង Microsoft MakeCode សម្រាប់ micro:bit', hk3_c: 'សរសេរកូដ និងសាកល្បងគម្រោង micro:bit ក្នុងកម្មវិធីក្លែងធ្វើ' });
   Object.assign(KM, { r_neo: 'ប្រភេទ Coding · ថ្ងៃទី១៩ មករា ២០២៥' });
   Object.assign(KM, { sasmoSub: 'ការប្រកួតអូឡាំពិកគណិតវិទ្យាអន្តរជាតិសិង្ហបុរី' });
@@ -229,8 +236,8 @@
 
   /* ---------- Typing effect ---------- */
   const PHRASES = {
-    en: ['Computer Engineering Student', 'Future Developer & Programmer', 'Future Embedded ML Engineer', 'Microsoft Office 365 User'],
-    km: ['និស្សិតវិស្វកម្មកុំព្យូទ័រ', 'អ្នកអភិវឌ្ឍ និងអ្នកសរសេរកម្មវិធីនាពេលអនាគត', 'វិស្វករ Embedded ML នាពេលអនាគត', 'អ្នកប្រើប្រាស់ Microsoft Office 365']
+    en: ['Electrical Engineering Student', 'Future Full-Stack Developer', 'Future Semiconductor Professional', 'Microsoft Office 365 User'],
+    km: ['និស្សិតវិស្វកម្មអគ្គិសនី', 'អ្នកអភិវឌ្ឍ Full-Stack នាពេលអនាគត', 'អ្នកជំនាញ Semiconductor នាពេលអនាគត', 'អ្នកប្រើប្រាស់ Microsoft Office 365']
   };
   const seg = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter(undefined, { granularity: 'grapheme' }) : null;
   const parts = w => seg ? [...seg.segment(w)].map(s => s.segment) : [...w];
@@ -555,10 +562,10 @@
   if (codeCard) {
     const w = c => t => '<span class="' + c + '">' + t + '</span>';
     const kw = w('kw'), fn = w('fn'), prop = w('prop'), str = w('str'), com = w('com'), tp = w('tp');
-    const name = str('"Doryco Chorng"'), role = str('"Future Developer &amp; Programmer"'), study = str('"Computer Engineering"'), dream = str('"Embedded ML Engineer"');
+    const name = str('"Doryco Chorng"'), role = str('"Future Full-Stack Developer"'), study = str('"Computer Engineering"'), dream = str('"Semiconductor Industry"');
     const s1 = [str('"HTML"'), str('"CSS"'), str('"Angular"')].join(', ') + ',';
     const s2 = str('"TypeScript"') + ', ' + str('"JavaScript"') + ',';
-    const s3 = str('"Java"') + ', ' + str('"Python"');
+    const s3 = str('"Java"') + ', ' + str('"Python"') + ', ' + str('"Apps Script"');
     const SNIPPETS = {
       python: ['written in Python', [
         com('# a quick summary of me'),
@@ -715,7 +722,7 @@
       typeCode();
       codeLang = lang;
       updateCaption();
-      codeCard.setAttribute('aria-label', 'A short summary of Doryco written ' + phrase.replace('written ', '') + ': a future developer and programmer studying computer engineering who dreams of becoming an embedded ML engineer.');
+      codeCard.setAttribute('aria-label', 'A short summary of Doryco written ' + phrase.replace('written ', '') + ': a future full-stack developer studying computer engineering who dreams of a job in the semiconductor industry.');
     }
     tabs.forEach((t, i) => {
       t.addEventListener('click', () => setLang(t.dataset.lang));
@@ -973,14 +980,14 @@
       en: {
         tips: {
           home: 'Hi, I am Byte! Try the language tabs on the code card. I can show you the same summary in JS, Java, Python, TS or JSON.',
-          about: 'That is Doryco! He loves learning to code and building something new, and dreams of becoming an Embedded ML Engineer. Scroll down for his personal journey.',
+          about: 'That is Doryco! He loves learning to code and building something new, and dreams of working in the semiconductor industry. Scroll down for his personal journey.',
           skills: 'Frontend, backend, tools and Office. Point at a card to see its colour light up. Git, GitHub and the terminal are in here too.',
           roles: 'Student, developer, troubleshooter, volunteer, leader: lots of hats. Which one would you pick?',
           education: 'Follow the line from Cambodia to Tacoma. Scroll slowly and watch the plane land at every school.',
           experience: 'Two chapters: helping teachers and the community as class monitor, and fixing computers and printers.',
           achievements: 'Six competitions on one route. Click any photo to see it big. Those medals are real!',
           hackathon: 'Photos from Kidkathon and Tech Kid, Cambodia: a cardboard smart house, coding with micro:bit and MakeCode. Click any print to see it big.',
-          articles: 'His articles live on their own page. Open it to read them, or ask me what they are about.',
+          articles: ART_LOCKED ? 'His articles are locked for now. Please check back later!' : 'His articles live on their own page. Open it to read them, or ask me what they are about.',
           contact: 'Ready to say hi? Fill in the form and it goes straight to his inbox, or find him on GitHub and LinkedIn.'
         },
         act: { home: 'Show me JSON', about: 'Say it in Khmer', skills: 'Show me the tools', roles: 'Light them up', education: 'Go to Experience', experience: 'Go to Achievements', achievements: 'Open a photo', hackathon: 'Open a photo', articles: 'Open articles', contact: 'Start typing' },
@@ -999,14 +1006,14 @@
       km: {
         tips: {
           home: 'សួស្តី! ខ្ញុំឈ្មោះ Byte។ សាកល្បងចុចផ្ទាំងភាសានៅលើប្រអប់កូដ ខ្ញុំអាចបង្ហាញ JS, Java, Python, TS ឬ JSON។',
-          about: 'នេះគឺ ជង់ ឌូរីកូ! គាត់ចូលចិត្តរៀនសរសេរកូដ និងបង្កើតអ្វីដែលថ្មីៗ ហើយសុបិនចង់ក្លាយជាវិស្វករ Embedded ML។ រំកិលចុះក្រោមដើម្បីមើលដំណើរផ្ទាល់ខ្លួនរបស់គាត់។',
+          about: 'នេះគឺ ជង់ ឌូរីកូ! គាត់ចូលចិត្តរៀនសរសេរកូដ និងបង្កើតអ្វីដែលថ្មីៗ ហើយសុបិនចង់ធ្វើការក្នុងឧស្សាហកម្ម semiconductor។ រំកិលចុះក្រោមដើម្បីមើលដំណើរផ្ទាល់ខ្លួនរបស់គាត់។',
           skills: 'Frontend, Backend, ឧបករណ៍ និង Office។ ដាក់ព្រួញលើកាតនីមួយៗដើម្បីមើលពណ៌។ Git, GitHub និង terminal ក៏នៅទីនេះដែរ។',
           roles: 'និស្សិត អ្នកអភិវឌ្ឍ អ្នកដោះស្រាយបញ្ហា អ្នកស្ម័គ្រចិត្ត អ្នកដឹកនាំ៖ ច្រើនតួនាទី។ តើអ្នកចង់ជ្រើសរើសតួណា?',
           education: 'តាមខ្សែពីកម្ពុជាទៅ Tacoma។ រំកិលយឺតៗ ដើម្បីមើលយន្តហោះចុះចតនៅសាលានីមួយៗ។',
           experience: 'ជំពូកពីរ៖ ជួយលោកគ្រូអ្នកគ្រូ និងសហគមន៍ក្នុងនាមប្រធានថ្នាក់ និងជួសជុលកុំព្យូទ័រ និងម៉ាស៊ីនបោះពុម្ព។',
           achievements: 'ការប្រកួតប្រាំមួយក្នុងផ្លូវតែមួយ។ ចុចលើរូបភាពណាមួយដើម្បីមើលធំ។ មេដាយទាំងនេះពិតប្រាកដ!',
           hackathon: 'រូបថតពី Kidkathon និង Tech Kid កម្ពុជា៖ ផ្ទះឆ្លាតវៃពីក្រដាសកាតុង និងការសរសេរកូដជាមួយ micro:bit និង MakeCode។ ចុចលើរូបណាមួយដើម្បីមើលធំ។',
-          articles: 'អត្ថបទរបស់គាត់នៅលើទំព័រផ្ទាល់ខ្លួន។ បើកវាដើម្បីអាន ឬសួរខ្ញុំថាវាអំពីអ្វី។',
+          articles: ART_LOCKED ? 'អត្ថបទរបស់គាត់ត្រូវបានចាក់សោជាបណ្តោះអាសន្ន។' : 'អត្ថបទរបស់គាត់នៅលើទំព័រផ្ទាល់ខ្លួន។ បើកវាដើម្បីអាន ឬសួរខ្ញុំថាវាអំពីអ្វី។',
           contact: 'ចង់ជម្រាបសួរទេ? បំពេញទម្រង់ ហើយសារនឹងទៅដល់ប្រអប់សំបុត្ររបស់គាត់ ឬរកគាត់នៅ GitHub និង LinkedIn។'
         },
         act: { home: 'បង្ហាញ JSON', about: 'ប្តូរជាអង់គ្លេស', skills: 'បង្ហាញឧបករណ៍', roles: 'បន្លិចតួនាទី', education: 'ទៅបទពិសោធន៍', experience: 'ទៅសមិទ្ធផល', achievements: 'បើករូបភាព', hackathon: 'បើករូបភាព', articles: 'បើកអត្ថបទ', contact: 'ចាប់ផ្តើមសរសេរ' },
@@ -1248,9 +1255,9 @@
         a: ['Doryco keeps a stable 4.0 GPA at TCC. It was not always like that: he started with E grades as a child, then rose to B in high school.',
             'ជង់ ឌូរីកូ រក្សា GPA 4.0 ស្ថិរភាពនៅ TCC។ វាមិនមែនតែងតែបែបនេះទេ៖ កាលនៅតូចគាត់ទទួលបានពិន្ទុ E បន្ទាប់មកឡើងដល់ B នៅវិទ្យាល័យ។'] },
       { id: 'skills', q: ['What are his skills?', 'គាត់មានជំនាញអ្វីខ្លះ?'], go: 'skills', next: ['tools', 'office', 'experience'],
-        k: ['skill', 'skills', 'tech', 'programming', 'languages', 'code', 'coding', 'stack', 'frontend', 'backend', 'front end', 'back end', 'html', 'css', 'angular', 'typescript', 'javascript', 'java', 'python', 'can he do', 'know how'], kk: ['ជំនាញ', 'ភាសាកម្មវិធី', 'កូដ', 'សរសេរកម្មវិធី', 'បច្ចេកវិទ្យា'],
-        a: ['Frontend: HTML, CSS and Angular. Backend: TypeScript, JavaScript, Java and Python. He also uses Git, GitHub, the terminal, networking basics and Microsoft Office 365.',
-            'Frontend៖ HTML, CSS និង Angular។ Backend៖ TypeScript, JavaScript, Java និង Python។ គាត់ក៏ប្រើ Git, GitHub, terminal, មូលដ្ឋានបណ្តាញ និង Microsoft Office 365 ដែរ។'] },
+        k: ['skill', 'skills', 'tech', 'programming', 'languages', 'code', 'coding', 'stack', 'frontend', 'backend', 'front end', 'back end', 'html', 'css', 'angular', 'typescript', 'javascript', 'java', 'python', 'apps script', 'google apps script', 'can he do', 'know how'], kk: ['ជំនាញ', 'ភាសាកម្មវិធី', 'កូដ', 'សរសេរកម្មវិធី', 'បច្ចេកវិទ្យា'],
+        a: ['Frontend: HTML, CSS and Angular. Backend: TypeScript, JavaScript, Java, Python and Google Apps Script. He also uses Git, GitHub, the terminal, networking basics and Microsoft Office 365.',
+            'Frontend៖ HTML, CSS និង Angular។ Backend៖ TypeScript, JavaScript, Java, Python និង Google Apps Script។ គាត់ក៏ប្រើ Git, GitHub, terminal, មូលដ្ឋានបណ្តាញ និង Microsoft Office 365 ដែរ។'] },
       { id: 'office', q: ['Does he use Microsoft Office?', 'គាត់ប្រើ Microsoft Office ទេ?'], go: 'skills', next: ['skills', 'tools'],
         k: ['office', 'word', 'excel', 'powerpoint', 'outlook', 'teams', 'onedrive', 'microsoft'], kk: ['អូហ្វីស', 'office', 'វើដ', 'អិចសែល'],
         a: ['Yes! Microsoft Office 365: Word, Excel, PowerPoint, Outlook, Teams and OneDrive.', 'បាទ! Microsoft Office 365៖ Word, Excel, PowerPoint, Outlook, Teams និង OneDrive។'] },
@@ -1259,9 +1266,9 @@
         a: ['Yes. He uses Git and GitHub to save and share code, terminal commands like git commit and mkdir, and ipconfig to check network settings.',
             'បាទ។ គាត់ប្រើ Git និង GitHub ដើម្បីរក្សា និងចែករំលែកកូដ ពាក្យបញ្ជា terminal ដូចជា git commit និង mkdir និង ipconfig សម្រាប់មើលការកំណត់បណ្តាញ។'] },
       { id: 'dream', q: ['What is his dream job?', 'ការងារក្តីសុបិនរបស់គាត់គឺអ្វី?'], go: 'about', next: ['skills', 'contact'],
-        k: ['dream', 'future', 'goal', 'career', 'want to be', 'become', 'embedded', 'ml', 'machine learning', 'ai', 'plan'], kk: ['ក្តីសុបិន', 'អនាគត', 'គោលដៅ', 'ចង់ធ្វើ', 'ចង់ក្លាយ'],
-        a: ['His dream job is Embedded ML Engineer: combining computer engineering and machine learning to build smart devices.',
-            'ការងារក្តីសុបិនរបស់គាត់គឺវិស្វករ Embedded ML៖ ផ្សំវិស្វកម្មកុំព្យូទ័រ និង machine learning ដើម្បីបង្កើតឧបករណ៍ឆ្លាតវៃ។'] },
+        k: ['dream', 'future', 'goal', 'career', 'want to be', 'become', 'semiconductor', 'semiconductors', 'chip', 'chips', 'plan'], kk: ['ក្តីសុបិន', 'អនាគត', 'គោលដៅ', 'ចង់ធ្វើ', 'ចង់ក្លាយ'],
+        a: ['His dream job is in the semiconductor industry, working with the chips that power every device.',
+            'ការងារក្តីសុបិនរបស់គាត់គឺធ្វើការក្នុងឧស្សាហកម្ម semiconductor ជាមួយបន្ទះឈីបដែលដំណើរការឧបករណ៍ទាំងអស់។'] },
       { id: 'experience', q: ['What experience does he have?', 'គាត់មានបទពិសោធន៍អ្វីខ្លះ?'], go: 'experience', next: ['achievements', 'contact'],
         k: ['experience', 'work', 'job', 'worked', 'volunteer', 'monitor', 'troubleshoot', 'printer', 'computer issues', 'fix', 'repair', 'leadership', 'leader'], kk: ['បទពិសោធន៍', 'ការងារ', 'ស្ម័គ្រចិត្ត', 'ប្រធានថ្នាក់', 'ម៉ាស៊ីនបោះពុម្ព', 'ជួសជុល'],
         a: ['Sep 2024 to Jul 2025: class monitor and community volunteer, helping teachers with daily tasks and taking on leadership responsibilities. Jun to Aug 2025: technical troubleshooting, fixing common computer issues and technical printer issues.',
@@ -1321,15 +1328,15 @@
       k: ['briefly', 'brief', 'summary', 'summarize', 'summarise', 'overview', 'in short', 'short version', 'tldr', 'tl;dr', 'sum up', 'recap', 'in a nutshell', 'whole website', 'everything'],
       kk: ['សង្ខេប', 'សេចក្តីសង្ខេប', 'ខ្លីៗ', 'ទាំងមូល', 'សរុប'],
       a: [() => 'In short: Doryco Chorng is a ' + currentAge() + '-year-old Cambodian international student, studying an A.S. in Computer Engineering at TCC with a 4.0 GPA.\n' +
-            '• Skills: HTML, CSS, Angular, TypeScript, JavaScript, Java, Python, Git and Office 365.\n' +
-            '• Dream: Embedded ML Engineer.\n' +
+            '• Skills: HTML, CSS, Angular, TypeScript, JavaScript, Java, Python, Apps Script, Git and Office 365.\n' +
+            '• Dream: a job in the semiconductor industry.\n' +
             '• Experience: class monitor and community volunteer, plus fixing computer and printer issues.\n' +
             '• Achievements: six math and coding competitions, with silver and bronze medals.\n' +
             '• Story: from E grades as a child to a 4.0 GPA in the United States.\n' +
             '• Contact: the form at the bottom of the page, or doryco.chorng@outlook.com.',
           () => 'សង្ខេប៖ ជង់ ឌូរីកូ ជានិស្សិតអន្តរជាតិខ្មែរ អាយុ ' + KH(currentAge()) + ' ឆ្នាំ កំពុងសិក្សាបរិញ្ញាបត្ររងផ្នែកវិស្វកម្មកុំព្យូទ័រ នៅ TCC ជាមួយ GPA 4.0។\n' +
-            '• ជំនាញ៖ HTML, CSS, Angular, TypeScript, JavaScript, Java, Python, Git និង Office 365។\n' +
-            '• ក្តីសុបិន៖ វិស្វករ Embedded ML។\n' +
+            '• ជំនាញ៖ HTML, CSS, Angular, TypeScript, JavaScript, Java, Python, Apps Script, Git និង Office 365។\n' +
+            '• ក្តីសុបិន៖ ឧស្សាហកម្ម semiconductor។\n' +
             '• បទពិសោធន៍៖ ប្រធានថ្នាក់ និងអ្នកស្ម័គ្រចិត្តសហគមន៍ ព្រមទាំងជួសជុលកុំព្យូទ័រ និងម៉ាស៊ីនបោះពុម្ព។\n' +
             '• សមិទ្ធផល៖ ការប្រកួតគណិតវិទ្យា និងកូដប្រាំមួយ ជាមួយមេដាយប្រាក់ និងមេដាយសំរិទ្ធ។\n' +
             '• រឿងរបស់គាត់៖ ពីពិន្ទុ E កាលនៅតូច ដល់ GPA 4.0 នៅសហរដ្ឋអាមេរិក។\n' +
@@ -1344,17 +1351,17 @@
     KB.push({
       id: 'articles', boost: 6, q: ['Does he write articles?', 'តើគាត់សរសេរអត្ថបទទេ?'], go: 'articles', next: ['skills', 'contact'],
       k: ['article', 'articles', 'blog', 'write', 'writing', 'posts', 'read'], kk: ['អត្ថបទ', 'ប្លក់', 'អាន'],
-      a: ['Yes! He writes short articles about coding, learning and building.\n• Where: the Articles page (open it from the Articles section)\n• Read: anyone can read them\n• Write: only the owner can add or edit articles',
+      a: ART_LOCKED ? ['Yes, but his articles are locked for now. Please check back later.', 'បាទ ប៉ុន្តែអត្ថបទរបស់គាត់ត្រូវបានចាក់សោជាបណ្តោះអាសន្ន។ សូមត្រឡប់មកវិញពេលក្រោយ។'] : ['Yes! He writes short articles about coding, learning and building.\n• Where: the Articles page (open it from the Articles section)\n• Read: anyone can read them\n• Write: only the owner can add or edit articles',
           'បាទ! គាត់សរសេរអត្ថបទខ្លីៗអំពីការសរសេរកូដ ការរៀន និងការបង្កើតអ្វីៗ។\n• នៅឯណា៖ ទំព័រអត្ថបទ (បើកពីផ្នែកអត្ថបទ)\n• អាន៖ អ្នកណាក៏អាចអានបាន\n• សរសេរ៖ មានតែម្ចាស់ប៉ុណ្ណោះដែលអាចបន្ថែម ឬកែអត្ថបទ']
     });
     /* RICH_ANSWERS: the longer answers, organised as a lead line plus labelled rows */
     const RICH = {
-      who: ['Doryco Chorng (Khmer: ជង់ ឌូរីកូ) is a Cambodian international student.\n• Studying: A.S. in Computer Engineering at TCC, Washington\n• Dream: Embedded ML Engineer\n• Known for: math and coding competitions and a 4.0 GPA',
-            'ជង់ ឌូរីកូ (Doryco Chorng) ជានិស្សិតអន្តរជាតិខ្មែរ។\n• កំពុងសិក្សា៖ បរិញ្ញាបត្ររង (A.S.) វិស្វកម្មកុំព្យូទ័រ នៅ TCC រដ្ឋ Washington\n• ក្តីសុបិន៖ វិស្វករ Embedded ML\n• ស្គាល់ដោយ៖ ការប្រកួតគណិតវិទ្យា និងកូដ និង GPA 4.0'],
+      who: ['Doryco Chorng (Khmer: ជង់ ឌូរីកូ) is a Cambodian international student.\n• Studying: A.S. in Computer Engineering at TCC, Washington\n• Dream: a job in the semiconductor industry\n• Known for: math and coding competitions and a 4.0 GPA',
+            'ជង់ ឌូរីកូ (Doryco Chorng) ជានិស្សិតអន្តរជាតិខ្មែរ។\n• កំពុងសិក្សា៖ បរិញ្ញាបត្ររង (A.S.) វិស្វកម្មកុំព្យូទ័រ នៅ TCC រដ្ឋ Washington\n• ក្តីសុបិន៖ ឧស្សាហកម្ម semiconductor\n• ស្គាល់ដោយ៖ ការប្រកួតគណិតវិទ្យា និងកូដ និង GPA 4.0'],
       school: ['He studies at Tacoma Community College (TCC) in Washington.\n• Degree: Associate degree (A.S.) in Computer Engineering\n• Path: skipped senior year of high school to start at TCC\n• Earns: a high school diploma and a college degree together\n• GPA: a stable 4.0',
                'គាត់សិក្សានៅ Tacoma Community College (TCC) រដ្ឋ Washington។\n• ថ្នាក់៖ បរិញ្ញាបត្ររង (A.S.) ផ្នែកវិស្វកម្មកុំព្យូទ័រ\n• ផ្លូវ៖ រំលងឆ្នាំចុងក្រោយនៃវិទ្យាល័យ ដើម្បីចាប់ផ្តើមនៅ TCC\n• ទទួលបាន៖ សញ្ញាបត្រវិទ្យាល័យ និងបរិញ្ញាបត្ររងរួមគ្នា\n• GPA៖ 4.0 ស្ថិរភាព'],
-      skills: ['His skills at a glance:\n• Frontend: HTML, CSS, Angular\n• Backend: TypeScript, JavaScript, Java, Python\n• Tools: Git, GitHub, terminal, networking\n• Office: Word, Excel, PowerPoint, Outlook, Teams, OneDrive',
-               'ជំនាញរបស់គាត់ដោយសង្ខេប៖\n• Frontend៖ HTML, CSS, Angular\n• Backend៖ TypeScript, JavaScript, Java, Python\n• ឧបករណ៍៖ Git, GitHub, terminal, បណ្តាញ\n• Office៖ Word, Excel, PowerPoint, Outlook, Teams, OneDrive'],
+      skills: ['His skills at a glance:\n• Frontend: HTML, CSS, Angular\n• Backend: TypeScript, JavaScript, Java, Python, Google Apps Script\n• Tools: Git, GitHub, terminal, networking\n• Office: Word, Excel, PowerPoint, Outlook, Teams, OneDrive',
+               'ជំនាញរបស់គាត់ដោយសង្ខេប៖\n• Frontend៖ HTML, CSS, Angular\n• Backend៖ TypeScript, JavaScript, Java, Python, Google Apps Script\n• ឧបករណ៍៖ Git, GitHub, terminal, បណ្តាញ\n• Office៖ Word, Excel, PowerPoint, Outlook, Teams, OneDrive'],
       experience: ['Two chapters of experience:\n• 2024–25: Class monitor and community volunteer (Sep 2024 to Jul 2025). Helped teachers with daily tasks and took on leadership.\n• 2025: Technical troubleshooting (Jun to Aug 2025). Fixed common computer issues and technical printer issues.',
                    'បទពិសោធន៍ពីរជំពូក៖\n• ២០២៤–២៥៖ ប្រធានថ្នាក់ និងអ្នកស្ម័គ្រចិត្តសហគមន៍ (កញ្ញា ២០២៤ ដល់ កក្កដា ២០២៥)។ ជួយលោកគ្រូអ្នកគ្រូក្នុងកិច្ចការប្រចាំថ្ងៃ និងទទួលខុសត្រូវក្នុងតួនាទីដឹកនាំ។\n• ២០២៥៖ ដោះស្រាយបញ្ហាបច្ចេកទេស (មិថុនា ដល់ សីហា ២០២៥)។ ជួសជុលបញ្ហាកុំព្យូទ័រទូទៅ និងបញ្ហាម៉ាស៊ីនបោះពុម្ព។'],
       education: ['Schools he attended, newest first:\n• 2026–now: Tacoma Community College, Washington\n• 2025–26: Stadium High School, Washington (11th grade)\n• 2024–25: NGS Preah Yukunthor High School, Cambodia (10th grade)\n• 2019–24: Pannasastra International School, Phnom Penh (grades 5 to 9)',
@@ -1771,7 +1778,7 @@
       avBox.style.setProperty('--bc', get('botColor') || '#58a6ff');
       avBox.innerHTML = BA.art(BA.STYLES.includes(st) ? st : 'robot');
     }
-    const data = (Array.isArray(window.ARTICLES_DATA) ? window.ARTICLES_DATA : []).filter(a => !a.draft)
+    const data = (!ART_LOCKED && Array.isArray(window.ARTICLES_DATA) ? window.ARTICLES_DATA : []).filter(a => !a.draft)
       .sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 3);
     function paint() {
       if (!list) return;

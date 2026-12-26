@@ -1329,3 +1329,12 @@ html[lang="km"] .bc-hint { line-height: 1.75; }
 /* the robot's colours are available everywhere (teaser and articles page), not only in Byte's strip */
 :root { --bot-body: #dfe7f3; --bot-shade: #b7c3d6; --bot-line: #7f8ea6; --bot-visor: #0b1018; }
 :root:not([data-theme="dark"]) { --bot-body: #ffffff; --bot-shade: #d4dce8; --bot-line: #93a1b8; --bot-visor: #1a2230; }
+
+/* ---------- Paused / maintenance screens (site-gate.js) ---------- */
+.site-closed body { overflow: auto; }
+.site-closed body > *:not(.gate) { display: none !important; }
+.gate { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 32px 20px; text-align: center; }
+.gate h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.15; letter-spacing: -.03em; }
+.gate p { max-width: 46ch; color: var(--muted); }
+.gate a { margin-top: 28px; color: var(--muted); font-size: .86rem; text-decoration: underline; text-underline-offset: 3px; }
+.gate-note { padding: 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); }

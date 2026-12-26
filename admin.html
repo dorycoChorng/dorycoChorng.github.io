@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Admin | Doryco Chorng</title>
+  <script>
+    (function () { var t = null; try { t = localStorage.getItem('theme'); } catch (e) {} document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark'); })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="articles.css" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="entered a-page ad-page">
+  <header class="nav" id="nav">
+    <a href="index.html" class="brand" aria-label="Portfolio home">Portfolio</a>
+    <nav class="a-links" aria-label="Pages"><a href="index.html">Home</a><a href="articles.html">Articles</a><a href="admin.html" class="active" aria-current="page">Admin</a></nav>
+    <div class="nav-tools"><button type="button" class="ob-btn" id="logout" hidden>Log out</button></div>
+  </header>
+
+  <main class="a-main ad-main">
+    <h1>Admin</h1>
+
+    <form class="ad-card" id="login" hidden>
+      <h2>Owner login</h2>
+      <p class="ad-hint">Use the same username and password as the articles page.</p>
+      <label>Username<input id="user" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required /></label>
+      <label>Password<input id="pass" type="password" autocomplete="current-password" required /></label>
+      <p class="m-err" id="loginErr" role="alert" hidden></p>
+      <button type="submit" class="ob-btn primary">Sign in</button>
+    </form>
+
+    <div id="panel" hidden>
+      <section class="ad-card">
+        <h2>What visitors can open</h2>
+        <form id="modes">
+          <div id="rows"></div>
+          <div class="ad-save"><button type="submit" class="ob-btn primary" id="save">Save</button><p id="status" role="status"></p></div>
+        </form>
+      </section>
+
+      <section class="ad-card">
+        <h2>Articles</h2>
+        <p class="ad-hint">Write in the editor, switch the story to "Ready to publish", then press "Publish now".</p>
+        <div class="ad-btns"><a class="ob-btn primary" href="articles.html#/new">Write an article</a><a class="ob-btn" href="articles.html">Manage articles</a></div>
+      </section>
+
+      <section class="ad-card" id="connect">
+        <h2>GitHub connection</h2>
+        <div id="ghOn" hidden><p class="ad-hint">Connected. Saving and publishing go straight to your website.</p><button type="button" class="ob-btn danger" id="ghOff">Disconnect</button></div>
+        <form id="ghForm" hidden>
+          <p class="ad-hint">Your website lives on GitHub, so saving needs a GitHub access token. You only do this once.</p>
+          <ol>
+            <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub's new token page</a>.</li>
+            <li>Under Repository access, choose "Only select repositories" and pick <b>dorycoChorng.github.io</b>.</li>
+            <li>Under Permissions, set <b>Contents</b> to <b>Read and write</b>.</li>
+            <li>Create the token and paste it here.</li>
+          </ol>
+          <label>Access token<input id="token" type="password" autocomplete="off" spellcheck="false" required /></label>
+          <label class="ad-check"><input id="remember" type="checkbox" /> Remember on this device (only on your own computer)</label>
+          <p class="m-err" id="ghErr" role="alert" hidden></p>
+          <button type="submit" class="ob-btn primary" id="ghGo">Connect</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="site-config.js"></script>
+  <script src="site-gate.js"></script>
+  <script src="owner.js"></script>
+  <script src="github-publish.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
